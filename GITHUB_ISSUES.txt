@@ -1,0 +1,24 @@
+Create these three Issues in your public GitHub repository. These are drafts;
+no GitHub Issues have been created by this download.
+
+TITLE: Build starting pantry data
+BODY:
+Create at least 30 fictional pantry products as a list of dictionaries.
+Include item, category, quantity, low_stock_level, and best_by_date.
+Use clear generic names, nonnegative integer counts, and YYYY-MM-DD dates.
+Document package units and check the complete Project Overview Data Rules.
+Acceptance: 30 or more valid records; no real client data.
+
+TITLE: Build core pantry lookup and low-stock feature
+BODY:
+Answer how much of an item is on hand and support 'what is low'.
+Use separate functions to search data and print readable results.
+Show each matching product separately and flag quantities at or below threshold.
+Acceptance: corn question returns 12 cans and low-stock query lists 11 items.
+
+TITLE: Handle bad input and record test results
+BODY:
+Ignore case and extra spaces, ask again after a blank input, and show a helpful
+message for unknown products. Keep accepting searches until quit.
+Run at least 10 tests and record expected and actual results in the README.
+Acceptance: required input cases pass and results are documented.
